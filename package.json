@@ -9,8 +9,8 @@
     "build": "vuepress build docs"
   },
   "dependencies": {
-    "async": "^3.2.0",
-    "axios": "^0.21.1",
+    "async": "^3.2.2",
+    "axios": "^0.30.2",
     "vuepress-plugin-sitemap": "^2.3.1"
   }
 }
